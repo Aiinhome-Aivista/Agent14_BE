@@ -17,7 +17,7 @@ COPY . .
 # Expose port 3030
 EXPOSE 3062
 
-# Command to run the application
+# Command to run the application.
 CMD ["python", "app.py"]
 
 
