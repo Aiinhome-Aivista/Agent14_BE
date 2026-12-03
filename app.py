@@ -775,7 +775,7 @@ def _bootstrap():
 _bootstrap()
 
 if __name__ == "__main__":
-    port = int(os.getenv("APP_PORT", "3019"))
+    port = int(os.getenv("APP_PORT", "3062"))
     host = os.getenv("APP_HOST", "0.0.0.0")
     debug = os.getenv("APP_ENV", "development") != "production"
     app.run(host=host, port=port, debug=debug, use_reloader=False)
